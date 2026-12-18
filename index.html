@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Selima Yesuf | Aspiring Full-Stack Developer</title>
+  <meta name="description" content="Explore Selima Yesuf’s studies at Wollo University, full-stack development interests and three interactive web applications.">
+  <link rel="icon" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <script defer src="js/main.js"></script>
+  <script defer src="js/projects.js"></script>
+  <script defer src="js/validation.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="#home">SELIMA.</a>
+      <nav id="links" aria-label="Main">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#blog">Interests</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="actions">
+        <button type="button" id="theme" hidden aria-label="Dark mode" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14A9.5 9.5 0 0 1 10 3a9.5 9.5 0 1 0 11 11Z"/></svg></button>
+        <a class="btn talk" href="#contact">Let’s Talk <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <button type="button" id="menu" aria-controls="links" aria-expanded="false" aria-label="Menu"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home">
+      <div class="wrap split hero">
+        <div>
+          <span class="label">Hello, I'm</span>
+          <h1>Selima Yesuf</h1>
+          <strong>Information Systems Student &amp; Aspiring Full-Stack Developer</strong>
+          <p>I'm a third-year Information Systems student at Wollo University with a passion for web development and creating meaningful digital solutions. I aspire to become a full-stack developer and use technology to solve real-world problems, support my community and make a positive impact.</p>
+          <p class="tagline">Building technology that makes a difference.</p>
+          <div class="actions">
+            <a class="btn" href="#projects">Explore My Projects <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h19M14 5l7 7-7 7"/></svg></a>
+            <a class="btn outline" href="#contact"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5h20v14H2z M2 6l10 8 10-8"/></svg> Contact Me</a>
+          </div>
+        </div>
+        <img src="assets/images/selima-hero.svg" alt="Illustrated student in an embroidered burgundy abaya and niqab holding books" width="1000" height="1000">
+      </div>
+      <a class="scroll" href="#about"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v19M5 14l7 7 7-7"/></svg> Scroll down</a>
+    </section>
+    <section id="about">
+      <div class="wrap split">
+        <img loading="lazy" width="1000" height="1000" src="assets/images/selima-about.svg" alt="A student in a burgundy niqab writing in a notebook at her desk">
+        <div>
+          <span class="label">Behind the portfolio</span>
+          <h2>About Me</h2>
+          <p>I am Selima Yesuf, a third-year Information Systems student at Wollo University, born in Kombolcha, Ethiopia.</p>
+          <p>My interest in technology has inspired me to explore web development and learn how digital systems can address everyday challenges. I am developing my knowledge of frontend and backend technologies, including HTML, CSS, JavaScript, React and Node.js.</p>
+          <p>My ambition is to become a full-stack developer who creates practical, accessible and meaningful software solutions. I am particularly interested in using technology to solve community problems and help improve people's lives.</p>
+          <p>Through academic learning and practical projects, I aim to continuously improve my technical abilities and grow as a developer.</p>
+        </div>
+      </div>
+    </section>
+    <section id="skills">
+      <div class="wrap">
+        <span class="label">Learning &amp; practice</span>
+        <h2>My Skills</h2>
+        <div class="grid two">
+          <article><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18"/></svg><h3>Frontend Development</h3>
+            <ul><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React</li></ul>
+          </article>
+          <article><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h18v7H3zM3 14h18v7H3zM6 6h2M6 17h2"/></svg><h3>Backend Development</h3>
+            <ul><li>Node.js</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="projects">
+      <div class="wrap">
+        <span class="label">My work</span>
+        <h2>Projects</h2>
+        <div id="filters" class="actions"></div>
+        <div id="cards" class="grid"><p>StudyFlow · Finora · Quizora</p></div>
+        <dialog aria-labelledby="detailTitle">
+          <form method="dialog"><button type="submit" class="outline btn">Close ×</button></form>
+          <h3 id="detailTitle">Project details</h3>
+          <div id="details"></div>
+        </dialog>
+      </div>
+    </section>
+    <section id="education">
+      <div class="wrap split">
+        <div><span class="label">Academic path</span><h2>Education</h2><p>Information System · Third Year</p></div>
+        <div class="timeline">
+          <h3>Wollo University</h3>
+          <small>Currently studying</small>
+          <p>Currently pursuing studies in Information Systems at Wollo University, with a growing interest in web development, software systems and technology-driven problem-solving.</p>
+        </div>
+      </div>
+    </section>
+    <section id="achievements">
+      <div class="wrap">
+        <span class="label">Milestones</span>
+        <h2>Academic &amp; Project Highlights</h2>
+        <div class="grid">
+          <article><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M19 9a7 7 0 1 1-14 0 7 7 0 1 1 14 0ZM8 15l-2 7 6-3 6 3-2-7M9 9l2 2 4-4"/></svg><h3>University studies</h3><p>I’m studying Information Systems at Wollo University.</p></article>
+          <article><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M19 9a7 7 0 1 1-14 0 7 7 0 1 1 14 0ZM8 15l-2 7 6-3 6 3-2-7M9 9l2 2 4-4"/></svg><h3>System development</h3><p>I’m exploring frontend and backend technologies through practical software projects.</p></article>
+          <article><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M19 9a7 7 0 1 1-14 0 7 7 0 1 1 14 0ZM8 15l-2 7 6-3 6 3-2-7M9 9l2 2 4-4"/></svg><h3>Educational applications</h3><p>This portfolio brings together tools for planning study tasks, tracking expenses and practicing quizzes.</p></article>
+        </div>
+      </div>
+    </section>
+    <section id="blog">
+      <div class="wrap">
+        <span class="label">Looking ahead</span>
+        <h2>Interests</h2>
+        <div class="grid two">
+          <article><h3>Career Goal</h3><p>My goal is to become a full-stack developer capable of designing and developing complete web applications, from user interfaces to backend systems.</p></article>
+          <article><h3>Personal Interests</h3><ul><li>Full-stack web development</li><li>Building practical software systems</li><li>Community-focused technology solutions</li><li>Helping people through digital innovation</li><li>Continuous learning in software development</li></ul></article>
+        </div>
+      </div>
+    </section>
+    <section id="contact">
+      <div class="wrap split">
+        <div>
+          <span class="label">Contact</span>
+          <h2>Let’s Talk</h2>
+          <p><span id="greeting">Hello!</span> Have a question about my work? I’d love to hear from you.</p>
+          <p><a href="mailto:selima235gg@gmail.com">selima235gg@gmail.com</a><br><a href="https://github.com/selima235gg-oss">GitHub · selima235gg-oss</a></p>
+        </div>
+        <form id="contactForm">
+          <p>Practice form only. It checks your entries locally and sends no email.</p>
+          <label for="fullName">Full name (2–80 characters)</label>
+          <input type="text" id="fullName" required minlength="2" maxlength="80" aria-describedby="fullNameError">
+          <small id="fullNameError"></small>
+          <label for="email">Email address (5–254 characters)</label>
+          <input type="email" id="email" required minlength="5" maxlength="254" aria-describedby="emailError">
+          <small id="emailError"></small>
+          <label for="subject">Subject (3–120 characters)</label>
+          <input type="text" id="subject" required minlength="3" maxlength="120" aria-describedby="subjectError">
+          <small id="subjectError"></small>
+          <label for="message">Message (20–1500 characters)</label>
+          <textarea rows="5" id="message" required minlength="20" maxlength="1500" aria-describedby="messageError"></textarea>
+          <small id="messageError"></small>
+          <button type="submit" class="btn" disabled>Send Message (demo)</button>
+          <p role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a class="logo" href="#home">SELIMA.</a>
+      <p>© <span id="year">2026</span> Selima Yesuf. All rights reserved.</p>
+      <p>Designed with purpose, passion and a commitment to continuous learning.</p>
+      <div class="actions"><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a><a href="#home">Back to top ↑</a></div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 158" stroke="#ffe0ce" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<g id="book"><path fill="#a6374e" d="M0 0h130v22H0Q-14 11 0 0Z"/><path fill="#ffdec5" d="M124 4H12q-6 7 0 14h112q-4-7 0-14Z"/><path stroke="#bb7065" d="M30 9h89M14 13h84"/></g>
+<path id="star" fill="#ffdfb2" d="M0-7Q0 0 5 0Q0 0 0 7Q0 0-5 0Q0 0 0-7"/>
+</defs>
+<path d="M16 138h321M43 146h66m115 0h79"/>
+<use href="#book" transform="translate(69 115)"/><use href="#book" transform="translate(192 92) scale(-1 1)"/><use href="#book" transform="translate(62 88) rotate(-11)"/>
+<path fill="#e79c88" d="M100 86l18-4v26l-9-5-9 8Z"/>
+<path d="M257 99q39-16 18 12l-20 7M211 77c-20-19 18-19 0-40m18 37c-12-13 14-18 5-30"/>
+<path fill="#f9d5bb" d="M196 89q0 36 14 48h37q14-12 14-48Z"/><ellipse cx="228.5" cy="89" rx="32" ry="6" fill="#64152d"/>
+<path fill="#922341" stroke="none" d="M228 125q-21-17-7-18 4 0 7 5 3-5 7-5 14 1-7 18"/>
+<path d="M282 136q11-51 40-81m-23 41q-28-21-10-46 12 15 10 46 15-29 42-21-8 17-42 21m-10 22q18-21 39-11-14 14-39 11m25-52q-3-29 23-36-1 21-23 36" fill="#c86272"/>
+<use href="#star" x="48" y="54"/><use href="#star" x="143" y="31"/><use href="#star" x="263" y="27"/><use href="#star" x="26" y="108"/><circle cx="85" cy="33" r="2"/><circle cx="182" cy="47" r="2"/>
+</svg>

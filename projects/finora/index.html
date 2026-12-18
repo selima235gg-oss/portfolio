@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Finora · Personal Expense Tracker</title>
+    <link rel="icon" href="assets/icons/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+  </head>
+  <body>
+    <aside>
+      <div class="brand">
+        <img src="assets/icons/favicon.svg" alt="">Finora<button type="button"
+          id="menu"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          ☰ Menu
+        </button>
+      </div>
+      <nav id="nav"></nav>
+      <footer>Manage money.<br>Build better habits.</footer>
+    </aside>
+    <main>
+      <header>
+        <h1 tabindex="-1">Dashboard</h1>
+        <button type="button" id="theme">Theme</button
+        ><button type="button" class="primary" id="add">＋ Add transaction</button>
+      </header>
+<a href="../../index.html#projects" class="portfolio-link">← Back to Portfolio</a>
+      <p id="warning" role="alert"></p>
+      <div id="view"></div>
+    </main>
+    <dialog aria-labelledby="heading"><form id="editor">
+      <h2 id="heading">Transaction details</h2>
+      <button type="submit" formmethod="dialog">Close</button>
+    </form></dialog>
+    <div id="notice" role="status"></div>
+    <script src="js/validation.js"></script>
+    <script src="js/transactions.js"></script>
+    <script src="js/charts.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

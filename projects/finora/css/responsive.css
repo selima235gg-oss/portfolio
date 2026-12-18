@@ -1,0 +1,120 @@
+a {
+  color: var(--accent);
+}
+@media (max-width: 1150px) {
+  .stats,
+  #filters {
+    grid-template-columns: 1fr 1fr;
+  }
+  aside {
+    position: static;
+    width: auto;
+    padding: 14px;
+  }
+  .brand {
+    margin: 0;
+    font-size: 26px;
+  }
+  #menu {
+    display: block;
+    margin-left: auto;
+  }
+  footer,
+  nav {
+    display: none;
+  }
+  nav.open {
+    display: block;
+  }
+  main {
+    padding: 20px 3%;
+  }
+}
+@media (max-width: 880px) {
+  .grid:not(.stats) {
+    grid-template-columns: 1fr;
+  }
+  table,
+  tbody,
+  tr,
+  td {
+    display: block;
+    max-width: none;
+  }
+  thead {
+    position: absolute;
+    clip-path: inset(100%);
+    width: 1px;
+    overflow: hidden;
+  }
+  tr {
+    border-top: 1px solid var(--line);
+    padding: 10px 0;
+  }
+  td {
+    border: none;
+    display: grid;
+    grid-template-columns: 38% 62%;
+    padding: 4px 0;
+  }
+  td:before {
+    content: attr(data-label);
+    color: var(--muted);
+  }
+  td small {
+    grid-column: 2;
+  }
+  td:last-child {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+}
+@media (max-width: 600px) {
+  h1 {
+    font-size: 27px;
+  }
+  header {
+    gap: 6px;
+  }
+  #add {
+    width: 100%;
+  }
+  article,
+  section,
+  dialog {
+    padding: 14px;
+  }
+  .grid,
+  form {
+    gap: 10px;
+  }
+  form,
+  #filters {
+    grid-template-columns: 1fr;
+  }
+  article i {
+    display: grid;
+    margin-bottom: 6px;
+  }
+  article strong {
+    font-size: 16px;
+  }
+  .stats {
+    font-size: 13px;
+  }
+}
+@media (max-width: 359px) {
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    transform: none !important;
+  }
+  #notice:not(:empty) {
+    left: 4%;
+  }
+}

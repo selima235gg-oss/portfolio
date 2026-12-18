@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260">
+<defs>
+<linearGradient id="red" x2=".3" y2="1"><stop stop-color="#ce5264"/><stop offset="1" stop-color="#740020"/></linearGradient>
+<linearGradient id="pages"><stop stop-color="#dda678"/><stop offset=".2" stop-color="#fff1d5"/><stop offset="1" stop-color="#f9cd9f"/></linearGradient>
+<path id="leaf" d="M0 0Q-31 -24 -9 -60Q13 -30 0 0" fill="#9a2443"/>
+<path id="star" d="M0 -14Q1 0 11 0Q1 1 0 14Q-1 1 -11 0Q-1 0 0 -14" fill="#da963b"/>
+<g id="book"><path d="M0 0H185V41H0Q-32 20 0 0" fill="currentColor"/><path d="M66 5H182Q173 20 182 36H66Q45 21 66 5" fill="url(#pages)"/><path d="M70 15H169M80 24H176M62 30H154" stroke="#dbad85"/><path d="M6 1Q-9 20 6 40M14 1Q-1 20 14 40M45 1Q30 20 45 40" stroke="#ffd893" stroke-width="3" fill="none"/></g></defs>
+<ellipse cx="248" cy="233" rx="188" ry="10" fill="#89243b" opacity=".14"/>
+<circle cx="248" cy="138" r="109" fill="#f6d7d3"/>
+<ellipse cx="240" cy="140" rx="206" ry="68" transform="rotate(-16 240 140)" stroke="#dba199" stroke-dasharray="5 5" fill="none"/>
+<use href="#star" x="101" y="85"/><use href="#star" x="365" y="42"/><use href="#star" x="420" y="124"/><use href="#star" x="52" y="144"/>
+<g transform="translate(349 224) rotate(21)"><path d="M0 0Q-17 -59 6 -113" stroke="#800020" fill="none" stroke-width="3"/><use href="#leaf" transform="translate(0 -94) rotate(22)"/><use href="#leaf" transform="translate(-7 -55) rotate(-26)"/><use href="#leaf" transform="translate(-7 -64) rotate(62)" opacity=".75"/><use href="#leaf" transform="translate(-5 -27) rotate(73)"/><use href="#leaf" transform="translate(-3 -5) rotate(88)" opacity=".65"/></g>
+<use href="#book" transform="translate(141 190) scale(1.17 1)" color="#800020"/>
+<use href="#book" transform="translate(324 150) scale(-1.17 1)" color="#df8953"/>
+<use href="#book" transform="translate(142 110) scale(1.06 1)" color="#ae324b"/>
+<path d="M251 164v49l12 -10 12 10v-49" fill="#950e32"/>
+<g transform="rotate(-8 215 75)">
+<path d="M151 59v49Q218 138 281 108V59" fill="#500014"/>
+<path d="M96 56L217 10 341 56 217 100Z" fill="url(#red)" stroke="#730023" stroke-width="4"/>
+<path d="M217 55L123 62V119" fill="none" stroke="#ffcb68" stroke-width="4"/><ellipse cx="217" cy="54" rx="10" ry="5" fill="#ffd782"/><path d="M114 144L120 111H126L132 144Z" fill="#efa334"/><circle cx="123" cy="110" r="6" fill="#ffce66"/></g></svg>

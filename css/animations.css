@@ -1,0 +1,15 @@
+@keyframes float {
+  50% { transform:translateY(-8px) }
+}
+@keyframes rise {
+  from { opacity:0; transform:translateY(16px) }
+}
+@media(prefers-reduced-motion:no-preference) {
+  .hero img { animation:float 6s ease-in-out infinite }
+  .revealed { animation:rise .6s ease-out }
+  .revealed li { animation:rise .65s .12s backwards }
+}
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto }
+  * { transition:none !important }
+}
